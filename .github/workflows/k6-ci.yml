@@ -14,11 +14,11 @@ permissions:
 
 jobs:
   ci:
-    uses: grafana/k6-ci/.github/workflows/all.yml@7dc7a71c57a30eddd3f1591ee0cc5abaeedafa14 # v0.5.4
+    uses: grafana/k6-ci/.github/workflows/all.yml@0ba523aa57462044a8b707a0ddedb29a9b1d6d79 # v0.5.5
     with:
       # This repo is an xk6 extension, so keep extension testing on.
       skip-extension-testing: false
       # Run the multi-version Go tests.
       skip-tests: false
       # Pin to the same SHA as the `uses:` line above for a reproducible lint config.
-      k6-ci-ref: 7dc7a71c57a30eddd3f1591ee0cc5abaeedafa14
+      k6-ci-ref: 0ba523aa57462044a8b707a0ddedb29a9b1d6d79
