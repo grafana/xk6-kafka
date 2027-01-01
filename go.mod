@@ -7,7 +7,7 @@ toolchain go1.26.12
 require (
 	github.com/grafana/sobek v0.0.0-20261105103427-a5b602015248
 	github.com/iskorotkov/avro/v2 v2.35.0
-	github.com/pavlo-v-chernykh/keystore-go/v4 v4.5.0
+	github.com/pavlo-v-chernykh/keystore-go/v4 v4.6.0
 	github.com/stretchr/testify v1.12.1
 	github.com/twmb/franz-go v1.22.3
 	github.com/twmb/franz-go/pkg/kmsg v1.15.3
